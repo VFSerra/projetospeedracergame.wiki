@@ -1,16 +1,16 @@
-**# Movimentação**
+# Movimentação
 
 O "Mach 5" se movimenta com as keybindings básicas de um jogo, W para acelerar para frente, A e D para virar para esquerda e direita, respectivamente. E por fim, a tecla S para dar ré.
 
 A aceleração do carro protagonista será crescente conforme o jogador segure a tecla W, e quanto mais veloz você esteja, maior é o multiplicador de pontos.
 
-**# Interação com o Cenário**
+## Interação com o Cenário
 
 O objetivo principal do jogo é chegar ao final do trajeto passando pelos 3 cenários desviando dos obstáculos e outros corredores. E o seu fator rejogabilidade é o sistema de pontos, que incentiva a superação de recordes do jogador e outros jogadores.
 
 O carro viajará pelos 3 cenários através de portais localizados no final da estrada de cada ambiente. 
 
-**# Main Event **
+## Main Event 
 
 Cada cenário tem um "evento principal" para atrapalhar o jogador. No primeiro cenário, próximo ao portal um prédio colapsa e cai sobre a pista, e caso o jogador não esteja em uma certa velocidade ele terá o caminho obstruído ou será esmagado. 
 
